@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Arya 👋
 
-<!--
-**arya-prog410/arya-prog410** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile!
 
-Here are some ideas to get you started:
+## 🚀 About Me
+I'm passionate about programming, especially in C. I enjoy learning new concepts, solving problems, and building projects to improve my skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Languages & Tools
+- C
+- GCC
+- macOS/Linux
+- VS Code
+
+
+
+## ⚡ Fun Fact
+I love exploring new programming languages and sharing my knowledge with others!
+
+
